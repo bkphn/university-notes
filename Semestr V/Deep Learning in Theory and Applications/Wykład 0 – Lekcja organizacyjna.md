@@ -72,3 +72,4 @@ Należy uwzględnić w swoim projekcie co najmniej jedną z poniższych metod:
 #### 10. Bezpieczeństwo, prywatność i integralność AI
 - **Opis:** Zabezpieczanie potoków (ang. *pipelines*) uczenia maszynowego, ochrona własności intelektualnej modelu oraz zapobieganie wyciekom danych w całym cyklu życia AI.
 - **Przykładowe techniki:** Obrona przed inwersją modelu (ang. *model inversion*) i wnioskowaniem o przynależności (ang. *membership inference*), wykrywanie backdoorów i trojanów, cyfrowe znaki wodne i śledzenie pochodzenia treści, oduczanie maszynowe (ang. *machine unlearning*), dynamiczne maskowanie danych osobowych (PII) oraz poufne wnioskowanie z użyciem zaufanych środowisk wykonawczych (Trusted Execution Environments - TEEs).
+$\mathcal{}$
