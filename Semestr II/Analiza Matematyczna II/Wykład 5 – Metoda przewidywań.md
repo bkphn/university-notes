@@ -15,7 +15,7 @@ Pierwszym sposobem jest uzmiennianie stałej: na początku liczymy CORJ, następ
 > 5. **Obliczamy pochodną $y'$**, potrzebną do podstawienia pod równanie wyjściowe: $y' = F'(x) \cdot c(x) + F(x) \cdot c'(x)$.
 > 6. **Podstawiamy wyznaczone $y, y'$** pod równanie początkowe: $y' + f(x) \cdot y = h(x) \implies (F'(x) \cdot c(x) + F(x) \cdot c'(x)) + f(x) \cdot (F(x) \cdot c(x)) = h(x)$.
 > 7. **Upraszczamy równanie** – jeżeli wszystko zrobiliśmy dobrze, to $c(x)$ powinno nam się skrócić: $c'(x) \cdot F(x) = h(x)$.
-> 8. **Wyznaczamy funkcję pierwotną $c(x)$**: $c'(x) = \frac{h(x)}{F(x)} \implies c(x) = \int \frac{h(x)}{F(x)} \, dx \implies c(x) = H(x) + C$.
+> 8. **Wyznaczamy funkcję pierwotną $c(x)$**: $c'(x) = \frac{h(x)}{F(x)} \implies c(x) = \int \frac{h(x)}{F(x)} \, \mathrm{d}x \implies c(x) = H(x) + C$.
 > 9. **Podstawiamy funkcję $c(x)$** pod równanie $y$ z punktu 4 (tam gdzie uzmienniliśmy $c$): $y = F(x) \cdot (H(x) + C)$.
 
 ## Metoda przewidywań
@@ -45,7 +45,7 @@ W zależności od tego, jaką funkcję niezależną od $y$ mamy w równaniu, nas
 > [!example] Przykład
 > Oblicz $y' - y = x + e^x$:
 > 1. $y' - y = x + e^x$
-> 2. **CORJ**: $y' - y = 0 \implies y' = y \implies \frac{dy}{dx} = y \implies \int \frac{1}{y} \, dy = \int dx \implies \ln|y| = x + c \implies y = e^x \cdot e^c \implies y = ce^x$
+> 2. **CORJ**: $y' - y = 0 \implies y' = y \implies \frac{\mathrm{d}y}{\mathrm{d}x} = y \implies \int \frac{1}{y} \, \mathrm{d}y = \int \mathrm{d}x \implies \ln|y| = x + c \implies y = e^x \cdot e^c \implies y = ce^x$
 > 3. **CSRN**: Dla $h(x) = x + e^x$ przewidujemy rozwiązanie. Ponieważ $e^x$ występuje już w CORJ, próbujemy z czynnikiem $x$: $y = Ax + B + Cxe^x$.
 > 4. Po zróżnicowaniu $y' = A + Cxe^x + Ce^x$ i podstawieniu do równania wyjściowego otrzymujemy układ dla współczynników:
 >

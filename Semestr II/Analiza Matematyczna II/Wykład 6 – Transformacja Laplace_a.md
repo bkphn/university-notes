@@ -9,7 +9,7 @@ Transformacja Laplace'a jest przekształceniem funkcji czasu $f(t)$ (stąd zasad
 
 Niech $f: \mathbb{R} \to \mathbb{R}(\mathbb{C})$ będzie oryginałem. Transformatą Laplace'a funkcji $f$ dla argumentu $s \in \mathbb{C}$ nazywamy:
 
-$$\mathcal{L}[f](s) = \int_{0}^{\infty} f(t) \cdot e^{-st} \, dt$$
+$$\mathcal{L}[f](s) = \int_{0}^{\infty} f(t) \cdot e^{-st} \, \mathrm{d}t$$
 
 > [!example] Wyprowadzenie transformaty Laplace'a dla funkcji $f(x) = \begin{cases} 1, & x \ge 0 \\ 0, & x < 0 \end{cases}$
 > $$\mathcal{L}[f] = \int_{0}^{\infty} 1 \cdot e^{-sx} \, dx = \lim_{A \to \infty} \int_{0}^{A} e^{-sx} \, dx = \lim_{A \to \infty} \left[-\frac{1}{s} \cdot e^{-sx}\right]_{0}^{A} =$$
@@ -47,7 +47,7 @@ W analizie często wykorzystujemy następujące funkcje:
   Dla transformat Laplace'a przyjmujemy, że $A = [0, \infty)$, więc $\mathbb{1}(t) = \begin{cases} 1, & t \ge 0 \\ 0, & t < 0 \end{cases}$.
 * **Delta Diraca:** $\delta(t)$ jest reprezentacją nieskończenie krótkiego impulsu o całkowitej powierzchni równej 1:
 
-  $$\int_{-\infty}^{\infty} \delta(t) \, dt = 1 \land \delta(t) = \begin{cases} 0, & t \neq 0 \\ \infty, & t = 0 \end{cases}$$
+  $$\int_{-\infty}^{\infty} \delta(t) \, \mathrm{d}t = 1 \land \delta(t) = \begin{cases} 0, & t \neq 0 \\ \infty, & t = 0 \end{cases}$$
 
 ## Własności transformat Laplace'a
 Transformaty Laplace'a spełniają własności:
@@ -55,7 +55,7 @@ Transformaty Laplace'a spełniają własności:
 
 $$\mathcal{L}[f'(t)] = s \cdot \mathcal{L}[f(t)] - f(0^{+})$$
 
-  *(Ponieważ: $\mathcal{L}[f'(t)] = \int_{0}^{\infty} f'(t)e^{-st} \, dt = [f(t) \cdot e^{-st} - \int f(t)e^{-st} \cdot (-s) \, dt]_0^\infty = -f(0^{+}) + s\mathcal{L}[f(t)]$)*.
+  *(Ponieważ: $\mathcal{L}[f'(t)] = \int_{0}^{\infty} f'(t)e^{-st} \, \mathrm{d}t = [f(t) \cdot e^{-st} - \int f(t)e^{-st} \cdot (-s) \, \mathrm{d}t]_0^\infty = -f(0^{+}) + s\mathcal{L}[f(t)]$)*.
 * **Liniowość:**
 
 $$\mathcal{L}[\alpha f(t) + \beta g(t)] = \alpha \mathcal{L}[f(t)] + \beta \mathcal{L}[g(t)]$$
@@ -63,7 +63,7 @@ $$\mathcal{L}[\alpha f(t) + \beta g(t)] = \alpha \mathcal{L}[f(t)] + \beta \math
 ## Odwrotna transformacja Laplace'a
 Transformatą odwrotną do transformaty Laplace'a jest transformata $\mathcal{L}^{-1}$, opisywana wzorem:
 
-$$\mathcal{L}^{-1}[F(s)](t) = \frac{1}{2\pi i} \int_{c-\infty i}^{c+\infty i} F(s)e^{st} \, ds, \quad t > 0$$
+$$\mathcal{L}^{-1}[F(s)](t) = \frac{1}{2\pi i} \int_{c-\infty i}^{c+\infty i} F(s)e^{st} \, \mathrm{d}s, \quad t > 0$$
 
 ## Zastosowania transformacji Laplace'a
 Transformacja Laplace'a pozwala na szybsze i skuteczniejsze obliczanie problemów Cauchy'ego (równań różniczkowych z warunkami początkowymi).

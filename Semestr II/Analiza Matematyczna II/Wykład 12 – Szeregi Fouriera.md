@@ -1,11 +1,11 @@
 ## Iloczyn skalarny i ortogonalność funkcji
 Iloczyn skalarny dwóch funkcji $f(x)$ i $g(x)$ zwraca pole pod wykresem iloczynu tych funkcji i definiujemy go wzorem:
 
-$$\langle f, g \rangle = \int_{-\pi}^{\pi} f(x)g(x) \, dx$$
+$$\langle f, g \rangle = \int_{-\pi}^{\pi} f(x)g(x) \, \mathrm{d}x$$
 
 Mówimy, że funkcje $f(x)$ i $g(x)$ są **ortogonalne**, kiedy pole pod wykresem ich iloczynu wynosi zero, czyli $\langle f, g \rangle = 0$. Oznacza to, że funkcje te są „prostopadłe” do siebie w przestrzeni funkcji. Układ funkcji $(\sin 0x, \sin 1x, \sin 2x, \dots, \cos 0x, \cos 1x, \cos 2x, \dots)$ jest układem ortogonalnym. Zachodzi również:
 
-$$\int_{-\pi}^{\pi} \sin mx \cdot \cos nx \, dx = 0, \quad m \neq n$$
+$$\int_{-\pi}^{\pi} \sin mx \cdot \cos nx \, \mathrm{d}x = 0, \quad m \neq n$$
 
 ## Szereg Fouriera
 Szereg Fouriera to sposób rozbicia funkcji okresowej na sumę nieskończonej ilości funkcji sinus i cosinus. Szereg Fouriera ma postać:
@@ -19,9 +19,9 @@ $$f(x) \sim \frac{a_0}{2} + \sum_{n=1}^{\infty} [a_n \cos nx + b_n \sin nx]$$
 ### Współczynniki Fouriera
 Współczynniki $a_n$ i $b_n$ nazywamy współczynnikami Fouriera, gdzie $a_n$ to współczynniki cosinusowe, a $b_n$ to współczynniki sinusowe. Obliczamy je ze wzorów:
 
- $$a_n = \frac{1}{\pi} \cdot \int_{-\pi}^{\pi} f(x) \cdot \cos nx \, dx$$
+ $$a_n = \frac{1}{\pi} \cdot \int_{-\pi}^{\pi} f(x) \cdot \cos nx \, \mathrm{d}x$$
 
-$$b_n = \frac{1}{\pi} \cdot \int_{-\pi}^{\pi} f(x) \cdot \sin nx \, dx$$
+$$b_n = \frac{1}{\pi} \cdot \int_{-\pi}^{\pi} f(x) \cdot \sin nx \, \mathrm{d}x$$
 
 **Własności parzystości:**
 * Jeżeli funkcja $f$ jest funkcją **parzystą**, czyli $f(x) = f(-x)$, to wtedy wszystkie współczynniki sinusowe $b_n$ są zerowe.
@@ -55,11 +55,11 @@ $$g(x) = \frac{\pi}{2} - \frac{4}{\pi} \left(\frac{\cos x}{1^2} + \frac{\cos 3x}
 > 1. **Badamy parzystość:** $f(-x) = -x$, zatem funkcja jest nieparzysta, więc $\forall_{n \in \mathbb{N}} \, a_n = 0$.
 > 2. **Obliczamy współczynniki $b_n$** przez całkowanie przez części:
 >
->    $$b_n = \frac{1}{\pi} \int_{-\pi}^{\pi} x \cdot \sin nx \, dx = \frac{2}{\pi} \int_{0}^{\pi} x \cdot \sin nx \, dx$$
+>    $$b_n = \frac{1}{\pi} \int_{-\pi}^{\pi} x \cdot \sin nx \, \mathrm{d}x = \frac{2}{\pi} \int_{0}^{\pi} x \cdot \sin nx \, \mathrm{d}x$$
 >
 >    Podstawiając $u = x, v' = \sin nx$ oraz $u' = 1, v = -\frac{\cos nx}{n}$:
 >
->    $$b_n = \frac{2}{\pi} \left[-\frac{x \cos nx}{n} - \int -\frac{\cos nx}{n} \, dx\right]_0^\pi = \frac{2}{n\pi} \left[-x \cos nx + \frac{\sin nx}{n}\right]_0^\pi$$
+>    $$b_n = \frac{2}{\pi} \left[-\frac{x \cos nx}{n} - \int -\frac{\cos nx}{n} \, \mathrm{d}x\right]_0^\pi = \frac{2}{n\pi} \left[-x \cos nx + \frac{\sin nx}{n}\right]_0^\pi$$
 >
 >    $$b_n = \frac{2}{\pi n} [-\pi \cos(n\pi) + 0 - 0 + 0] = \frac{-2 \cos(n\pi)}{n} = \frac{-2(-1)^n}{n}$$
 >

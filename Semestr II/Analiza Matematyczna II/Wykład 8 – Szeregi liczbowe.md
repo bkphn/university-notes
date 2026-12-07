@@ -52,7 +52,7 @@ W badaniu zbieżności często porównuje się szeregi do szeregu postaci $\sum_
 Badając zbieżność szeregu możemy posłużyć się następującymi kryteriami:
 1. **Badanie zbieżności szeregu całką oznaczoną**: Jeżeli $a(n)$ jest ciągła, nieujemna i malejąca oraz $a_n = a(n)$, to:
 
-$$\sum_{n=0}^{\infty} a_n \text{ jest zbieżny} \implies \int_{0}^{\infty} a(x) \, dx \neq \pm\infty$$
+$$\sum_{n=0}^{\infty} a_n \text{ jest zbieżny} \implies \int_{0}^{\infty} a(x) \, \mathrm{d}x \neq \pm\infty$$
 
 2. **Badanie zbieżności asymptotycznej**: Jeżeli funkcje $f(n)$ i $g(n)$ zachowują się w identyczny sposób dla dużych $n$, to mówimy, że są **asymptotycznie równe** i zapisujemy jako $f(n) \sim g(n)$. Aby dwie funkcje były asymptotycznie równe, granica ich ilorazu musi być równa 1:
    $$f(n) \sim g(n) \iff \lim_{n \to \infty} \frac{f(n)}{g(n)} = 1$$

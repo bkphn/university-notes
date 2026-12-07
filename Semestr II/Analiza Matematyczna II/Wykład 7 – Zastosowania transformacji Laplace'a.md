@@ -30,9 +30,9 @@ Transformacja Laplace'a pozwala na szybsze i skuteczniejsze obliczanie problemó
 ## Przesunięcia w argumencie
 Dla przesunięć w argumentach prawdziwe są następujące własności:
 
- $$\mathcal{L}[f(t - t_0) \cdot \mathbb{1}(t - t_0)](s) = \int_{t_0}^{\infty} f(t - t_0) e^{-st} \, dt = e^{-st_0} \cdot \mathcal{L}[f(t)](s)$$
+ $$\mathcal{L}[f(t - t_0) \cdot \mathbb{1}(t - t_0)](s) = \int_{t_0}^{\infty} f(t - t_0) e^{-st} \, \mathrm{d}t = e^{-st_0} \cdot \mathcal{L}[f(t)](s)$$
 
-$$\mathcal{L}[f(t)](s - s_0) = \int_{0}^{\infty} f(t) e^{-(s - s_0)t} \, dt = \mathcal{L}[e^{s_0 t} f(t)](s)$$
+$$\mathcal{L}[f(t)](s - s_0) = \int_{0}^{\infty} f(t) e^{-(s - s_0)t} \, \mathrm{d}t = \mathcal{L}[e^{s_0 t} f(t)](s)$$
 
 Wynika z nich bezpośrednio wzór na transformację odwrotną:
 

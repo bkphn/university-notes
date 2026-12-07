@@ -45,7 +45,7 @@ Powyższe warunki muszą być spełnione również dla pochodnej dowolnego rzęd
 
 ## Funkcjonały i dystrybucje
 **Funkcjonałem** nazywamy odwzorowanie, które jako argument przyjmuje funkcję, a jako wartość zwraca liczbę ($T : X \to \mathbb{R}$, gdzie $X$ jest przestrzenią funkcji). Przykłady:
-  * $T(f) = \int_{a}^{b} f(x) \, dx$ (zwraca pole pod wykresem)
+  * $T(f) = \int_{a}^{b} f(x) \, \mathrm{d}x$ (zwraca pole pod wykresem)
   * $T(f) = f(0)$ (zwraca wartość w punkcie zerowym)
 
 **Funkcjonałem liniowym** nazywamy odwzorowanie $T : \mathcal{D}(\mathbb{R}) \to \mathbb{R}$, dla którego zachodzi $T(\alpha f + \beta g) = \alpha T(f) + \beta T(g)$ dla dowolnych skalarów $\alpha, \beta$ i funkcji $f, g$.
@@ -66,18 +66,18 @@ $$\int_{\mathbb{R}} T' \cdot f = -\int_{\mathbb{R}} T \cdot f'$$
 > [!example] Pochodna funkcji Heaviside'a
 > Licząc pochodną funkcji Heaviside'a $\mathbb{1}(x)$ za pomocą definicji dystrybucyjnej:
 >
-> $$-\int_{\mathbb{R}} \mathbb{1}(x) \cdot f'(x) \, dx = -\int_{0}^{\infty} f'(x) \, dx = -[f(x)]_0^\infty = f(0) = \delta(x)$$
+> $$-\int_{\mathbb{R}} \mathbb{1}(x) \cdot f'(x) \, \mathrm{d}x = -\int_{0}^{\infty} f'(x) \, \mathrm{d}x = -[f(x)]_0^\infty = f(0) = \delta(x)$$
 >
 > W kontekście dystrybucji delta Diraca jest pochodną funkcji skokowej Heaviside'a ($\mathbb{1}'(x) = \delta(x)$).
 
 ### Własności delty Diraca
 Dystrybucja $\delta(x)$ to delta Diraca – reprezentacja nieskończenie krótkiego impulsu o całkowitej powierzchni równej 1. Opisuje ją wzór:
 
-$$\int_{-\infty}^{\infty} \delta(x) \, dx = 1 \land \delta(x) = \begin{cases} 0, & x \neq 0 \\ \infty, & x = 0 \end{cases}$$
+$$\int_{-\infty}^{\infty} \delta(x) \, \mathrm{d}x = 1 \land \delta(x) = \begin{cases} 0, & x \neq 0 \\ \infty, & x = 0 \end{cases}$$
 
 Na delcie Diraca można przesuwać argument:
 
-$$\delta(x - a) = \begin{cases} 0, & x \neq a \\ \infty, & x = a \end{cases}, \quad \int_{-\infty}^{\infty} \delta(x - a) \, dx = 1$$
+$$\delta(x - a) = \begin{cases} 0, & x \neq a \\ \infty, & x = a \end{cases}, \quad \int_{-\infty}^{\infty} \delta(x - a) \, \mathrm{d}x = 1$$
 
 **Transformacja Laplace'a dla delty Diraca:**
 Definiując deltę jako granicę $\delta(x) = \lim_{\varepsilon \to 0^{+}} \delta_\varepsilon(x)$, gdzie:
@@ -86,7 +86,7 @@ $$\delta_\varepsilon(x) = \begin{cases} \frac{1}{\varepsilon}, & x \in [0, \vare
 
 Obliczamy transformatę Laplace'a:
 
-$$\mathcal{L}[\delta_\varepsilon(x)](s) = \int_{0}^{\varepsilon} \frac{e^{-sx}}{\varepsilon} \, dx = \frac{e^{-s\varepsilon} - e^0}{-s\varepsilon}$$
+$$\mathcal{L}[\delta_\varepsilon(x)](s) = \int_{0}^{\varepsilon} \frac{e^{-sx}}{\varepsilon} \, \mathrm{d}x = \frac{e^{-s\varepsilon} - e^0}{-s\varepsilon}$$
 
 Przechodząc do granicy, otrzymujemy poszukiwaną transformatę:
 
