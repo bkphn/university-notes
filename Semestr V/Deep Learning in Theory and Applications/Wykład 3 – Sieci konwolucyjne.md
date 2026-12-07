@@ -32,7 +32,7 @@ $$\color{blue}c_{2}=0+1-1=0$$
 
 Po zakończeniu wszystkich iteracji otrzymujemy pełny wektor konwolucji:
 
-$$\mathbf{c}=(\color{red}c_{1}\color{black},\color{blue}c_{2}\color{black},c_{3},\dots,c_{8})=(\color{red}-1\color{black},\color{blue}0\color{black},-1,0,-2,1,-1,0)$$
+$$\mathbf{c}=({\color{red}c_{1}},{\color{blue}c_{2}},c_{3},\dots,c_{8})=({\color{red}-1},{\color{blue}0},-1,0,-2,1,-1,0)$$
 
 Na koniec wektor konwolucji przepuszczamy przez funkcję aktywacji $\Psi$. Jeżeli $\Psi=\mathrm{ReLU}$, to:
 
