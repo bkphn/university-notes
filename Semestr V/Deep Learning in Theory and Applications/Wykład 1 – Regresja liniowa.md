@@ -164,4 +164,3 @@ $$b^{(3)} = 181.25 - 0.5 \cdot \left( -(12 - 45779.5) - (17 - 32368.25) \right) 
 >$$\hat{y}=-580449x -38878.125$$
   > 
 >Możemy zauważyć, że nasz model przestrzelił minimum (ang. _overshooting_) i ucieka do nieskończoności, błędnie aproksymuje on punkty $(17,12), (12,17)$.
-
