@@ -183,16 +183,3 @@ Na koniec obliczamy neuron wyjściowy:
 $$\hat{y}_{1}=\Phi\left(\mathbf{z}^T\begin{bmatrix}
 u_{1}\\u_{2}\\u_{_{3}}
 \end{bmatrix} + hu_{4}\right)=\Phi(z_{1}u_{1}+z_{2}u_{2}+z_{3}u_{3}+hu_{4})$$
-
-## Backpropagation w konwolucyjnych
-Aby obliczyć backpropagation w sieci konwolucyjnej musi potraktować każdy współczynnik $w_{1},w_{2},w_{3}$ osobno i obliczyć dla nich pochodne cząstkowe. Alternatywnym podejściem jest przekształcenie konwolucji $\mathbf{x}\ast\mathbf{w}$ na iloczyn wektora i macierzy $\mathbf{w}\cdot \tilde{\mathbf{X}}$, gdzie $\tilde{\mathbf{X}}$ jest macierzą powstałą z wyciągnięcia wektora $\mathbf{w}$ z $\mathbf{x}\ast\mathbf{w}$.
-
-$$\mathbf{x\ast w}=\begin{bmatrix}
-x_{1}w_{1}+x_{2}w_{2}+x_{3}w_{3}\\
-x_{2}w_{1}+x_{3}w_{2}+x_{4}w_{3} \\
-x_{3}w_{1}+x_{4}w_{2}+x_{5}w_{3}
-\end{bmatrix}=\mathbf{w}\cdot \begin{bmatrix}
-x_{1}&x_{2}&x_{3}\\
-x_{2}&x_{3}&x_{4}\\
-x_{3}&x_{4}&x_{5}
-\end{bmatrix}=\mathbf{w}\cdot \tilde{\mathbf{X}}$$
