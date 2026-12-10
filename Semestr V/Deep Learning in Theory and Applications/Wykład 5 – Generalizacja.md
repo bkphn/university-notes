@@ -170,4 +170,3 @@ Gdzie:
 - $\mathbf{u}_{i}, \mathbf{w}_{i}$ to wagi neuronu $i$
 
 Neuron $0$ służy do zapominania dawnych wspomnień, natomiast neurony $1, 2$ zapamiętują nowe wspomnienia.
-
