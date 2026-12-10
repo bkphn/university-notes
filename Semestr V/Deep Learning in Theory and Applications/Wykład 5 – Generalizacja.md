@@ -1,5 +1,5 @@
 ## Przeuczenie
-**Przeuczeniem** (ang. *overfitting*) to zjawisko w uczeniu maszynowym, w którym model zbyt mocno dopasowuje się do danych treningowych, przez co osiąga bardzo dobre wyniki na zbiorze treningowym, ale znacznie gorsze na nowych, wcześniej niewidzianych danych.
+**Przeuczenie** (ang. *overfitting*) to zjawisko w uczeniu maszynowym, w którym model zbyt mocno dopasowuje się do danych treningowych, przez co osiąga bardzo dobre wyniki na zbiorze treningowym, ale znacznie gorsze na nowych, wcześniej niewidzianych danych.
 
 Innymi słowy, model zamiast nauczyć się ogólnych zależności występujących w danych, zaczyna uczyć się danych na pamięć.
 
@@ -88,8 +88,8 @@ Nieco prostszą metodą ograniczania wielkości parametrów $\theta$ jest **para
 
 ## Iteracja a epoka
 W uczeniu maszynowym, szczególnie podczas trenowania sieci neuronowych, **epoka** (ang. *epoch*) i **iteracja** (ang. *iteration*) opisują dwa różne poziomy procesu treningowego:
-- **Epoch**: jedno pełne przejście przez cały zbiór danych treningowych.
-- **Iteration**: jeden krok optymalizacji, podczas którego model przetwarza porcję danych (_batch_) i aktualizuje swoje parametry.
+- **Epoka**: jedno pełne przejście przez cały zbiór danych treningowych.
+- **Iteracja**: jeden krok optymalizacji, podczas którego model przetwarza porcję danych (_batch_) i aktualizuje swoje parametry.
 
 W wielu modelach epoka i iteracja jest tożsama, ponieważ model w trakcie każdego kroku optymalizacji przetwarza cały zbiór treningowy.
 
@@ -151,7 +151,7 @@ $$
 W praktycznych implementacjach wartość $B$ często wybieramy jako potęgę liczby $2$ z czysto praktycznego względu – GPU (ang. *Graphics Processing Unit*) najoptymalniej radzi sobie z przetwarzaniem danych pogrupowanych w $2^n$ elementów.
 
 ## Long-short term memory
-**Long-short term memory** (LSTM) to rodzaj rekurencyjnej sieci neuronowej, zaprojektowany do przetwarzania danych sekwencyjnych oraz uczenia się zależności występujących pomiędzy odległymi elementami sekwencji. LSTM są poniekąd poprzednikami LLM-ów, pierwsze czaty (między innymi popularne okienka *Can i help you?* opierały się właśnei na LSTM-ach).
+**Long-short term memory** (LSTM) to rodzaj rekurencyjnej sieci neuronowej, zaprojektowany do przetwarzania danych sekwencyjnych oraz uczenia się zależności występujących pomiędzy odległymi elementami sekwencji. LSTM są poniekąd poprzednikami LLM-ów, pierwsze czaty (między innymi popularne okienka *Can I help you?*) opierały się właśnie na LSTM-ach.
 
 LSTM jest siecią rekurencyjną, rekurencji poddajemy jednak całe **komórki LSTM** (ang. *LSTM cell*), a nie pojedyncze neurony. Budowa takiej sieci wygląda następująco:
 
